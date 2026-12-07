@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/clipboard-copier",
+  "branch": "main",
+  "title": "Clipboard Copier",
+  "description": "Copy text to the clipboard with one click, with styles written in SCSS and compiled to CSS.",
+  "accent": "#5c940d",
+  "app": "https://sairohitp.github.io/clipboard-copier/"
+}
